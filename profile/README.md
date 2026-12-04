@@ -7,7 +7,6 @@
 [![Docs](https://img.shields.io/badge/Docs-1f1f20?style=for-the-badge&logo=readthedocs&logoColor=white)](https://docs.ofox.ai)
 [![Discord](https://img.shields.io/badge/Discord-c9694a?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/invite/m4vrwQ39nB)
 [![X](https://img.shields.io/badge/-1f1f20?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ooffooxx)
-[![Status](https://img.shields.io/badge/Status-d98b70?style=for-the-badge&logo=statuspage&logoColor=white)](https://status.ofox.ai)
 
 **English** | **中文** | **Русский**
 
